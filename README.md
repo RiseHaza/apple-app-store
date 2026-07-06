@@ -1,4 +1,4 @@
-[Apple App Store](https://apify.com/scrapio/apple-app-store?fpr=data)
+[Apple App Store](https://apify.com/scrapier/apple-app-store?fpr=data)
 
 An apple app store scraper helps you gather detailed information from iOS app listings in an efficient and structured way 📱. It allows users to collect app data, ratings, and reviews without manual effort. Ideal for research, analysis, and tracking trends, this tool supports smarter insights across the Apple App Store ecosystem 🚀.
 
